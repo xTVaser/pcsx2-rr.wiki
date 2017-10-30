@@ -1,129 +1,129 @@
+# note
+this was just quickly translated in google translate, hasnt been updated or gone over in anyway
+
 # pcsx2-1.4.0-rr
-pcsx2-1.4.0-rr‚ÍA[pcsx2-1.4.0](https://github.com/PCSX2/pcsx2)‚ÉTASì¬‚Ì‚½‚ß‚Ì‹@”\‚ğ’Ç‰Á‚µ‚½”ñŒö®ƒGƒ~ƒ…ƒŒ[ƒ^‚Å‚·B  
-ŠT—v‚Í[README](https://github.com/pocokhc/pcsx2-1.4.0-rr)‚ğ‚²QÆ‚­‚¾‚³‚¢B  
+pcsx2-1.4.0-rr is an unofficial emulator with the addition of TAS creation function to [pcsx2-1.4.0] (https://github.com/PCSX2/pcsx2).
+For an overview, please refer to [README] (https://github.com/pocokhc/pcsx2-1.4.0-rr).
 
 
-# ’Ç‰Á‹@”\
-### ƒƒjƒ…[ƒo[(Movie)
+# Additional functions
+### Menu bar (Movie)
 
-||‹@”\|
-|---|---|
-|NewRecord|Recordƒ‚[ƒh‚Åƒtƒ@ƒCƒ‹‚ğŠJ‚«‚Ü‚·Bƒtƒ@ƒCƒ‹‚Ì’†g‚Í‰Šú‰»‚³‚ê‚Ü‚·B|
-|Play|Replayƒ‚[ƒh‚Åƒtƒ@ƒCƒ‹‚ğŠJ‚«‚Ü‚·B|
-|Stop|ƒtƒ@ƒCƒ‹‚ğ•Â‚¶‚Ü‚·B|
-|Convert(p2m->p2m2)|‹Œpcsx2-rr‚ÌKeyMovieƒtƒ@ƒCƒ‹‚ğÄ¶‚Å‚«‚é‚æ‚¤‚É•ÏŠ·‚µ‚Ü‚·B‚½‚¾‚¤‚Ü‚­“¯Šú‚ª‚Æ‚ê‚Ä‚¢‚Ü‚¹‚ñB|
-|Convert(v1.0~v1.2->v2.0 later)|KeyMovieƒtƒH[ƒ}ƒbƒg‚ğ•ÏX‚µ‚½‚Ì‚Å‚»‚ê‚É‡‚í‚¹‚ÄŒÃ‚¢ƒo[ƒWƒ‡ƒ“‚ÌKeyMovieƒtƒH[ƒ}ƒbƒg‚ªÄ¶‚Å‚«‚é‚æ‚¤‚É•ÏŠ·‚µ‚Ü‚·B|
-|Open KeyEditor Window...|KeyEditor‚ÌƒEƒBƒ“ƒhƒE‚ğŠJ‚«‚Ü‚·B|
+|| Function |
+| --- | --- |
+| NewRecord | Opens a file in Record mode. The contents of the file are initialized. |
+Open the file in Play | Replay mode. |
+| Stop | Close the file. |
+| Convert (p2m -> p2m2) | Convert the old pcsx2 - rr KeyMovie file so that it can be played. It just does not work out fine. |
+| Convert (v1.0 - v1.2 -> v2.0 later) | Since we changed the KeyMovie format, convert it so that older version of KeyMovie format can be played accordingly. |
+| Open KeyEditor Window ... | Opens the KeyEditor window. |
 
-¦NewRecord,Play‚Æ‚à‚ÉStopó‘Ô‚Ån‚Ü‚è‚Ü‚·BPƒL[‚ğ‰Ÿ‚µ‚ÄÄ¶‚µ‚Ä‚­‚¾‚³‚¢B  
+* Both New Record and Play begin with the Stop state. Please press P to play.
 
 
-### ƒVƒ‡[ƒgƒJƒbƒgƒL[
+### shortcut key
 
-|ƒ{ƒ^ƒ“|‹@”\|
-|---|---|
-|P|pause/unpause‚ÌØ‚è‘Ö‚¦|
-|space|frame advance|
-|R|ƒL[ƒ€[ƒr[‚ÌÄ¶ƒ‚[ƒh‚Æ˜^‰æƒ‚[ƒh‚ÌØ‚è‘Ö‚¦|
+| Button | Function |
+| --- | --- |
+| P | pause / unpause switching |
+| space | frame advance |
+| R | Switch between playback mode and recording mode of key movie |
 
 ### Lua
-Ú×‚Í[wiki](Lua)‚Ö
+For details [wiki] (Lua)
 
 ### KeyEditor
-Ú×‚Í[wiki](KeyEditor)‚Ö  
+For details [wiki] (KeyEditor)
 
 
-# ƒVƒ‡[ƒgƒJƒbƒgƒL[‚ÌƒL[•ÏX‚ÉŠÖ‚µ‚Ä
-‰º‹Lƒtƒ@ƒCƒ‹‚ğ‚¢‚¶‚Á‚Ä‚­‚¾‚³‚¢B  
-./inis_1.4.0/PCSX2-rr_keys.ini  
-‚½‚¾‚µAiniƒtƒ@ƒCƒ‹“à‚Ìà–¾‚É‚ ‚é’Ê‚èA  
-F5,F7,PAGE_UP,DELETE,HOME,INSERT ƒL[‚Íg—p‚µ‚È‚¢•û‚ª–³“ï‚Å‚·B  
+# About key change of shortcut key
+Please play with the following files.
+./inis_1.4.0/PCSX2-rr_keys.ini
+However, as described in the ini file,
+It is better not to use F5, F7, PAGE_UP, DELETE, HOME, INSERT keys.
 
 
-# ƒL[ƒ€[ƒr[ì¬‘z’èè‡(2017/4/9XV)
-  (desync‘Î‰è‡)  
-1. CDDVD(‹}‘¬)‚Å‚Æ‚è‚ ‚¦‚¸‹N“®‚µA­‚µi‚ß‚Ü‚·B  
-2. Movie¨NewRecord/Play‚ÅƒL[ƒtƒ@ƒCƒ‹‚ğ“Ç‚İ‚İ‚Ü‚·B  
-3. ‚à‚¤ˆê“xCDDVD(‹}‘¬)‚ÅÅ‰‚©‚çÄ¶‚µ‚Ü‚·B  
-(desync‘Î‰è‡‚±‚±‚Ü‚Å)  
-4. ’â~‚µ‚Ä‚¢‚Ü‚·‚Ì‚ÅAPƒL[‚Å“®‚©‚µ‚Ü‚·B  
-5. ì¬‚ğÄŠJ‚µ‚½‚¢ê‡‚ÍAì¬‚ğÄŠJ‚µ‚½êŠ‚Ü‚Å‚¢‚«‚»‚±‚ÅRƒL[‚ğ‰Ÿ‚µ‚Ü‚·B  
-  (Ä¶ƒ‚[ƒh‚©‚ç˜^‰æƒ‚[ƒh‚É‚È‚è‚Ü‚·)
-6. ˆÈ‰ºƒL[‚ğg‚Á‚Äì¬‚ği‚ß‚Ü‚·B
+# Key Movie Creation Assumption Procedure (Updated April 9, 2017)
+Â Â (desync correspondence procedure)
+1. Start with CDDVD (rapid) for the time being, and advance a little.
+2. Load key file with Movie â†’ New Record / Play.
+3. Play it again from the beginning with CDDVD (rapid) again.
+(Desync correspondence procedure up to here)
+4. Since it is stopped, move it with the P key.
+5. If you want to restart the creation, move to the place where creation was resumed and press the R key.
+Â Â (From playback mode to recording mode)
+6. Proceed with creation using the following keys.
 
- |ƒ{ƒ^ƒ“|‹@”\|
- |---|---|
- |P    |pause/unpause|
- |R    |ƒL[ƒ€[ƒr[‚Ìrecord/replay Ø‚è‘Ö‚¦|
- |space|frame advance|
- |F1       |QS|
- |F2       |toggle save slot(+1)|
- |SHIFT+F2 |toggle save slot(-1)|
- |F3       |QL|
+Â | Button | Function |
+Â | --- | --- |
+Â | P | pause / unpause |
+Â | R | switch key / movie record / replay |
+Â | space | frame advance |
+Â | F1 | QS |
+Â | F2 | toggle save slot (+1) |
+Â | SHIFT + F2 | toggle save slot (-1) |
+Â | F 3 | QL |
 
-¦‚»‚Ì‘¼ƒVƒ‡[ƒgƒJƒbƒgƒL[‚Ípscx2Œö®ƒy[ƒW‚ğ[QÆ](http://wiki.pcsx2.net/index.php/Hotkeys)  
-¦save‚µ‚½Œã‚·‚®‚Ésave‚ğs‚¤‚Æ‚¤‚Ü‚­‚¢‚©‚È‚¢‚Æ‚«‚ª‚ ‚è‚Ü‚·Bconsole‚Åsave‚Å‚«‚½‚±‚Æ‚ğŠm”F‚µ‚½‚Ù‚¤‚ª–³“ï‚Å‚·B  
+* Other shortcut keys are pscx2 official page [see] (http://wiki.pcsx2.net/index.php/Hotkeys)
+â€» There is a case that doing saving immediately after saving does not work. It is better to check what you can save with console.
 
 
-## desync‚ÉŠÖ‚µ‚Ä
-* ‰‰ñ‹N“®(CDDVD‹N“®)‚Æ2‰ñ–ÚˆÈ~‚Ì‹N“®(CDDVDÄ‹N“®)‚É‚æ‚é cpuRegs.cycle ‚Ì·ˆÙ‚ªŠm”F‚Å‚«‚Ä‚¢‚Ü‚·B  
-‚±‚ê‚É‚æ‚è’·ŠÔ‹N“®‚·‚é‚Æframe‚ª‚¸‚ê‚é(–{“–‚ÉŠÖ˜A‚ª‚ ‚é‚©‚Í•s–¾‚Å‚·)ê‡‚ª‚ ‚è‚Ü‚·B  
+About ## desync
+* The difference of cpuRegs.cycle due to the first activation (CDDVD activation) and the second and subsequent activation (CDDVD restart) has been confirmed.
+This may cause frames to shift if activated for a long time (it is unknown whether there is really a relationship).
 
-* QS/QLƒ~ƒX‚É‚æ‚éƒL[ƒtƒŒ[ƒ€‚Ìã‘‚«  
-QS/QL‚Ìó‘Ô‚ÆƒL[ƒtƒŒ[ƒ€‚ÍƒtƒŒ[ƒ€”‚µ‚©ŠÖ˜A‚ª‚ ‚è‚Ü‚¹‚ñBŠÔˆá‚Á‚½ã‘‚«‚Í‚²’ˆÓ‚­‚¾‚³‚¢B  
+* Overwrite keyframe with QS / QL miss
+QS / QL status and keyframes are related only to the number of frames. Please be careful of the wrong overwrite.
 
-* cddvd‚É•Û‘¶‚³‚ê‚Ä‚¢‚éŒ»İ‚ÍŒ»ó•Û‘¶‚µ‚Ä‚¢‚Ü‚¹‚ñ(Ÿ‰ñXV‚Å“K—p—\’è)
+* The current time saved in cddvd is not currently saved (it will be applied in the next update)
 
 
 # tips
-ƒL[ƒtƒ@ƒCƒ‹‚Íframe‚ªŠî€‚Æ‚È‚è‚»‚Ìframe‚Ì‚İ‚ğ“Ç‚İ‚İ/ã‘‚«‚µ‚Ü‚·B  
-‚Å‚·‚Ì‚ÅARƒL[‚Åreplayƒ‚[ƒh‚ÉØ‚è‘Ö‚¦‚Äˆê’èƒtƒŒ[ƒ€i‚Ü‚¹‚½ŒãARƒL[‚Årecordƒ‚[ƒh‚É‚µ‚Ä‹L˜^‚·‚é‚Æ‚¢‚¤‚±‚Æ‚ªo—ˆ‚Ü‚·B  
-  
+The key file is based on frame and reads / overwrites only that frame.
+So it is possible to switch to replay mode with the R key and advance to a certain frame, then record mode with the R key to record.
+Â Â 
 
-# ˜^‰æ‘z’èè‡
-1. ƒQ[ƒ€‚ğn‚ß‚é‘O‚ÉPlay‚Ån‚ß‚Ü‚·B
-2. ƒQ[ƒ€‚ğn‚ß‚½‚ç~‚Ü‚Á‚Ä‚¢‚é‚Æv‚¢‚Ü‚·‚Ì‚ÅAF12ƒL[‚Å˜^‰æ‚ğŠJn‚µ‚Ü‚·B  
-¦˜^‰æƒtƒ@ƒCƒ‹‚Ì•Û‘¶êŠ‚ÍŒ ŒÀ‚Ì‚ ‚éêŠ‚É‚µ‚Ä‚­‚¾‚³‚¢(windows10‚¾‚ÆCƒhƒ‰ƒCƒuˆÈ‰º‚ÍŒ ŒÀ‚ª‚È‚¢‚Ì‚Åƒz[ƒ€ƒfƒBƒŒƒNƒgƒŠ„§)  
-¦Œ ŒÀ‚ª‚È‚¢“™‚Å•Û‘¶‚³‚ê‚È‚¢ê‡‚Å‚àŒx“™‚ ‚è‚Ü‚¹‚ñ‚Ì‚Åƒtƒ@ƒCƒ‹‚ª‚Å‚«‚Ä‚¢‚é‚©Šm”F‚µ‚½‚Ù‚¤‚ª–³“ï‚Å‚·B  
-¦‰¹ƒtƒ@ƒCƒ‹‚Í•Ê‚Épcsx2‚Ìexeƒtƒ@ƒCƒ‹‚Æ“¯‚¶ƒfƒBƒŒƒNƒgƒŠ‚Éurecording.wavv‚Åì¬‚³‚ê‚Ü‚·B  
-¦‰¹ƒtƒ@ƒCƒ‹‚ÍPause‚âQL,QS‚ğ‚·‚é‚Æ‰f‘œƒtƒ@ƒCƒ‹‚Æ“¯Šú‚ª‚¸‚ê‚é‰Â”\«‚ª‚ ‚è‚Ü‚·B  
-3. PƒL[‚Åunpause‚µ‚Ä˜^‰æ‚·‚éB  
-  
-
-
-# ‚»‚Ì‘¼
-* ƒL[ƒtƒ@ƒCƒ‹‚Å‚·‚ªApcsx2‚Ìp2mƒtƒ@ƒCƒ‹‚Æ‚ÍŒİŠ·«‚ª‚ ‚è‚Ü‚¹‚ñB  
-•ÏŠ·‹@”\‚ğ•t‚¯‚Ü‚µ‚½‚ªA“¯Šú‚¸‚ê‚ªŒƒ‚µ‚­‘½•ªg‚¢•¨‚É‚È‚è‚Ü‚¹‚ñc  
-
-* ƒVƒ‡[ƒgƒJƒbƒgƒL[‚ÌƒL[ƒRƒ“ƒtƒBƒO‚ª‚µ‚½‚¢I  
-inis_1.4.0/PCSX2-rr_keys.ini  
-‚ğ•ÒW‚µ‚Ä‚­‚¾‚³‚¢B  
-
-* ƒQ[ƒ€‰æ–Ê‚ÅƒL[‚ª”½‰‚µ‚È‚¢  
-ğŒ‚Í•s–¾‚Å‚·‚ªAˆê’èŠÔ‰½‚à‚µ‚Ä‚¢‚È‚¢‚Æ‚È‚é‚ª‚ ‚è‚Ü‚·B  
-‚»‚Ìê‡‚ÍAƒƒCƒ“ƒƒjƒ…[‚ÉƒtƒH[ƒJƒX‚ğ‚ ‚Ä‚Ä‚©‚çƒQ[ƒ€‰æ–Ê‚ÉƒtƒH[ƒJƒX‚µ‚È‚¨‚·‚Æ‚È‚¨‚è‚Ü‚·B  
-  
-* ƒQ[ƒ€‰æ–Ê‚¾‚¯ƒtƒŠ[ƒY‚µ‚½  
-ƒQ[ƒ€‹N“®’†‚Åpause’†‚ÉƒRƒ“ƒgƒ[ƒ‰‚Ìİ’è‚È‚ÇƒƒCƒ“ƒtƒŒ[ƒ€‚ğ“®‚©‚·‚ÆŒÅ‚Ü‚éê‡‚ª‚ ‚è‚Ü‚·B  
-‚»‚Ì‚ÍƒVƒXƒeƒ€‚Ìƒƒjƒ…[‚©‚ç’†’f¨ÄŠJ‚Æ‚·‚é‚Æ‚È‚¨‚è‚Ü‚·B  
-  
-* pscx2–‘Ô‚ªƒtƒŠ[ƒY‚·‚é  
-–Å‘½‚É‚È‚¢‚Æv‚¢‚Ü‚·‚ªA‚à‚µ‚ ‚Á‚½‚çÄ‹N“®‚Å‚·c  
-
-* windowƒ^ƒCƒgƒ‹‚Ìframe”‚ÌXV‚ª’x‚¢  
-ˆê’èüŠú–ˆ‚ÉXV‚³‚ê‚é‚æ‚¤‚Å‚·B  
-KeyEditor‚Ìƒ^ƒCƒgƒ‹‚ªƒŠƒAƒ‹ƒ^ƒCƒ€‚ÅXV‚³‚ê‚Ü‚·‚Ì‚Å‚»‚¿‚ç‚ğ‚²Šm”F‚­‚¾‚³‚¢B  
-  
-* ƒXƒy[ƒX‰Ÿ‚µ‚Á‚Ï‚È‚µ‚Å•’Ê‚ÉÄ¶‚Å‚«‚È‚¢H  
-Œ»óo—ˆ‚È‚¢‚Å‚·BÀŒ»‚Ìd•û‚ª‚æ‚­‚í‚©‚Á‚Ä‚¢‚Ü‚¹‚ñB  
-
-* (PCSX2‚Ì)ÅV”Å‚Å‚Â‚­‚ê‚éH  
-Œ³‚Ì\‘¢‚Í‹É—Í‚¢‚¶‚Á‚Ä‚¢‚È‚¢(‚Â‚à‚è)‚Ì‚ÅAadd TAS code‚Ì‰ÓŠ‚ğ“K—p‚·‚ê‚ÎPCSX2‚ÌÅV”Å‚É‚à“K—p‰Â”\‚¾‚Æv‚¢‚Ü‚·B  
-‚Ü‚½AŒö®‚Ìv1.5.0‚ªrelease‚³‚ê‚ê‚Îƒ}[ƒW‚·‚é—\’è‚Å‚·B
-
-# ‚»‚Ì‘¼
-github‚Í‰SÒ‚Å‚ ‚Ü‚è•ª‚©‚Á‚Ä‚¢‚Ü‚¹‚ñB‰½‚©•s”õ‚â–â‘è‚ª‚ ‚ê‚Î˜A—‚¢‚½‚¾‚¯‚ê‚Î‚Æv‚¢‚Ü‚·B  
-˜A——pFpocopococpp198@gmail.com  
+# Recording assumption procedure
+1. Begin with Play before starting the game.
+2. Since I think that it is stopped when I start the game, I will start recording with the F12 key.
+* Please make sure the storage location of the recorded file is authorized place (Home directory recommended as there is no authority under C drive under windows 10)
+* Since there is no warning etc. even if it is not saved due to lack of authority, it is better to check if the file is created.
+* The sound file is created separately in "recording.wav" in the same directory as the exe file of pcsx2.
+â€» If you play Pause, QL, QS, sound file may be out of sync with video file.
+3. Use P key to unpause and record.
+Â Â 
 
 
+# Other
+* It is a key file, but it is incompatible with the p2m file of pcsx2.
+I added a conversion function, but synchronization deviation is intense and probably will not be usable ...
 
+* I want the key config of the shortcut key!
+inis_1.4.0 / PCSX2-rr_keys.ini
+Please edit.
+
+* When the key does not react on the game screen
+Although the condition is unknown, there are times when it does not do anything for a certain time.
+In that case, focus on the main menu and then focus on the game screen again.
+Â Â 
+* When game screen only froze
+During the game startup, if you move the mainframe such as the controller setting during pause, it may harden.
+At that time, you can stop from the menu of the system â†’ Interrupt â†’ Restart.
+Â Â 
+* pscx 2 things freeze
+I think that it is rare, but if there is a reboot ...
+
+* Updating the frame number of the window title is slow
+It seems to be updated every certain period.
+The title of KeyEditor will be updated in real time so please check it.
+Â Â 
+* Can not play normally with a space pressed?
+I can not do it at present. I do not understand how to realize it.
+
+* Can you make it with the latest version (PCSX 2)?
+I do not think that the original structure is as much as possible (intentionally), so I think that applying the add TAS code part will also be applicable to the latest version of PCSX2.
+Also, if the official v1.5.0 is released it will be merged.
+
+# Other
+github is a beginner and I do not know much. I think that you can contact me if there are any inadequacies or problems.
+For contact: pocopococpp198@gmail.com
