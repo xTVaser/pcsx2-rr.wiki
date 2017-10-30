@@ -2,16 +2,16 @@ This page explains the format of KeyMovie file created by this tool and the form
 
 ## format
 
-| address | size | default data | Description |
-| --- | - - | - - | - - |
-| 0x00 | 1 byte | 1 | KeyMovie version |
-| 0x01 | 1 byte | 0xCC | identifier |
-| 0x02 | 50 bytes | "PCSX2-1.4.0 - rr" | Emulator name |
-| 0x34 | 50 bytes || author (optional write) |
-| 0x66 | 50 byte || cdrom name |
-| 0x98 | 4 byte | 0 | MaxFrame |
-| 0x9C | 4 byte | 0 | UndoCount |
-| 0xA0 ~ | 16byte * n || block information follows this. |
+|address|size|default data|説明|
+|---|---|---|---|
+|0x00|1byte|1|KeyMovie version|
+|0x01|1byte|0xCC|識別子|
+|0x02|50byte|"PCSX2-1.4.0-rr"|エミュレータ名|
+|0x34|50byte||author(任意で書き込み)|
+|0x66|50byte||cdrom名|
+|0x98|4byte|0|MaxFrame|
+|0x9C|4byte|0|UndoCount|
+|0xA0~|16byte * n||block情報がこの後続きます。| 
 
 * Calculation method of specified frame key
 160 bytes (HEADER_SIZE) + n (frame) * 16 bytes (BLOCK_SIZE)
